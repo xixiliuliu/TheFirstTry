@@ -38,3 +38,6 @@ venv/
 tmp/
 temp/
 *.tmp
+
+# Local Git metadata backup
+.git-empty-backup/
